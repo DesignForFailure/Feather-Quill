@@ -18,6 +18,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     librsvg2-dev \
     xdg-utils \
     patchelf \
+    libpipewire-0.3-dev \
+    libgbm-dev \
+    libclang-dev \
     webkit2gtk-driver \
     xvfb \
   && rm -rf /var/lib/apt/lists/*
