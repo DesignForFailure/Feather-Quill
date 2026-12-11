@@ -51,6 +51,15 @@ ignore = [
     # large declared size. Same copy, same reachability as above: docx-rs is
     # write-only here. Feather Quill's own zip 9.x is patched.
     "RUSTSEC-2026-0429",
+    # zip < 9: `ZipStreamReader` extracts entries under local-header names that can
+    # differ from the central directory (0548), and AES entries are returned without
+    # checking their authentication code when the data ends early or is empty (0545).
+    # Both are on the read/extract side. Same single copy as above: zip 0.6.6 via
+    # docx-rs 0.4, which Feather Quill only uses to *write* DOCX. docx-rs 0.4.22 still
+    # needs zip 8.x, below the patched 9.x. Feather Quill's own zip 9.x is patched.
+    # Remove these once docx-rs moves to zip >= 9.
+    "RUSTSEC-2026-0545",
+    "RUSTSEC-2026-0548",
 ]
 
 # Don't treat unmaintained crate warnings as errors
