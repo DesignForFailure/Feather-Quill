@@ -111,7 +111,7 @@ case $OS in
     linux)
         # Check for common Tauri dependencies on Linux
         MISSING_DEPS=""
-        for pkg in libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev; do
+        for pkg in libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev libpipewire-0.3-dev libgbm-dev libclang-dev; do
             if ! dpkg -s "$pkg" &> /dev/null 2>&1; then
                 MISSING_DEPS="$MISSING_DEPS $pkg"
             fi

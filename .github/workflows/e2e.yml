@@ -75,6 +75,8 @@ jobs:
             libappindicator3-dev \
             librsvg2-dev \
             patchelf \
+            libpipewire-0.3-dev \
+            libgbm-dev \
             webkit2gtk-driver \
             xvfb
 

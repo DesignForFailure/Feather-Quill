@@ -95,7 +95,9 @@ export function collectContext(repo, manifest, chosen, variants, note = "") {
       ...Object.values(workingTree).flatMap((paths) => paths || []),
     ]),
   ].sort();
-  const areas = Object.groupBy(files, area);
+  // Object.groupBy needs Node 21+; CI and contributors run Node 20.
+  const areas = Object.create(null);
+  for (const file of files) (areas[area(file)] ??= []).push(file);
   const coverage = chosen.flatMap((suite) =>
     variants.map((variant) => {
       const entries = (manifest?.entries || []).filter(
