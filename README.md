@@ -122,6 +122,8 @@ Use this fork's [issue tracker](https://github.com/DesignForFailure/Feather-Quil
 
 Thank you to Josh Smith and the Kindling contributors for the application this fork builds on. Feather Quill is maintained independently by [DesignForFailure](https://github.com/DesignForFailure) and is not an official Kindling release.
 
+This fork's changes were written by DesignForFailure and Claude (Anthropic) as co-authors.
+
 The application code is covered by the [MIT license](LICENSE); the original copyright notice is retained. The original Feather Quill branding added by this fork is MIT-licensed; see [its notice](static/feather-quill/LICENSE.txt).
 
 The separately licensed Press mirror, guide, icons, artwork, and inherited rendered snapshots have been removed from the current source tree. Feather Quill uses an independently authored local theme. This is an independent implementation, not a certified clean-room process; see [the replacement record](docs/press-replacement.md).
